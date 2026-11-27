@@ -1,0 +1,16 @@
+{
+  "name": "mexicano-bot",
+  "version": "1.0.0",
+  "description": "Mexicano-Bot WhatsApp con Baileys",
+  "main": "bot-termux.js",
+  "scripts": {
+    "start": "node bot-termux.js"
+  },
+  "engines": {
+    "node": "20.x"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "6.7.18",
+    "pino": "^9.0.0"
+  }
+}
